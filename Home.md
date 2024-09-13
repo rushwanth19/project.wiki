@@ -40,7 +40,7 @@ Importing and Running The Project Through Eclipse EE:
 
 Step 1: Open Eclipse Enterprise Edition.
 
-Step 2: Click On File > Import > Git > Projects From Git > Clone Uri > Paste The Repository Url as: https://github.com/rushwanthproject/scr> Select master Branch > Next > Next > Finish.
+Step 2: Click On File > Import > Git > Projects From Git > Clone Uri > Paste The Repository Url as: https://github.com/rushwanth/project/scr> Select master Branch > Next > Next > Finish.
 
 Step 3: Go inside Java Resources > src > application.properties and update the values as below:
  a) Update value for db.username and db.password according to your installed mysql credentials.
